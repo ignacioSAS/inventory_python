@@ -9,3 +9,4 @@ inventario
     cantidad
 
 resumen
+
