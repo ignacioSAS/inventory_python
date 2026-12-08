@@ -1,9 +1,9 @@
-productos
+PRODUCTOS
     nombre
     precio
     categoria
 
-inventario
+INVENTARIO
     categoria
     productos
     cantidad
