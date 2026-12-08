@@ -1,0 +1,11 @@
+productos
+    nombre
+    precio
+    categoria
+
+inventario
+    categoria
+    productos
+    cantidad
+
+resumen
