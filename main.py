@@ -16,3 +16,5 @@ elif opcion == '2':
 
 elif opcion == '3':
     reporte_inventario(productos)
+
+
